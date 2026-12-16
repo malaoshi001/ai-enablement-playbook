@@ -118,7 +118,7 @@ ai-enablement-playbook/
 
 ## 作者
 
-马康 —— 16 年 HR / 组织专家。个人站：[makang.vip](https://makang.vip)
+马康 —— 16 年 HR / 组织专家。
 
 ## License
 
